@@ -10,7 +10,7 @@
 将本目录推到一个 GitHub 仓库（**仓库名建议保持 `aicz-skill`**），随后任何用户可通过：
 
 ```bash
-npx skills add <github-username>/aicz-skill
+npx skills add uxuySafe/aicz-skill
 ```
 
 把 skill 直接装到 Claude Code（`~/.claude/skills/aicz-skill/`）。
